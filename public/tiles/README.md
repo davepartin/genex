@@ -15,10 +15,10 @@ Drop the 24 charcoal JPEGs here, using these exact filenames (A–X order):
 11. `Kneel.jpeg`
 12. `Locked.jpeg`
 13. `Moses.jpeg`
-14. `Nile.jpeg`
-15. `Oppressed.jpeg`
+14. `Name.jpeg`
+15. `Outstretched.jpeg`
 16. `Passover.jpeg`
-17. `Quenched.jpeg`
+17. `Quick.jpeg`
 18. `RedSea.jpeg`
 19. `Sinai.jpeg`
 20. `Tabernacle.jpeg`
